@@ -1,0 +1,41 @@
+complaint_id,raw,valid
+7689435,"{""desk"":""Mortgage"",""reply"":""Thank you for reaching out. We understand your concerns and will review your situation promptly. We will get back to you shortly with next steps."",""needs_human"":true}",True
+8406189,"{""desk"":""Mortgage"",""reply"":""Thank you for reaching out. We appreciate you sharing your concerns and will review the details of your case promptly. We will get back to you with an update shortly."",""needs_human"":true}",True
+8182844,"{""desk"":""",False
+8049148,,False
+8318598,"{""desk"":""Cards"",""reply"":""Thank you for reaching out regarding your promotional APR concern. We appreciate the details you’ve provided and will review your account to better understand the situation. We’ll get back to you shortly with an update."",""needs_human"":false}",True
+8004366,"{""desk"":""Vehicle loan"",""reply"":""Thank you for bringing this matter to our attention. We appreciate the details you've shared and will review the situation promptly. We will get back to you with an update shortly."",""",False
+8258160,"{""desk"":""Student loan"",""reply"":""Thank you for reaching out and sharing your experience. We appreciate the details you’ve provided and will review your case promptly. We will get back to you with an update as soon as possible."",""needs_human"":true}",True
+8249256,"{""desk"":""Debt collection"",""reply"":""Thank you for bringing this matter to our attention. We are reviewing the details of your account and will respond shortly. Please allow us a few days to investigate."",""needs_human"":true}",True
+7553579,,False
+8403490,"{""desk"":""Other lending"",""reply"":""Thank you for bringing this to our attention. We will review your account details and get back to you shortly. Please allow us",False
+7747725,"{""desk"":""Vehicle loan"",""reply"":""Thank you for reaching out about your recent vehicle loan experience. We appreciate you bringing these concerns to our attention and will review the details of your account. We will get back to you shortly with an update."",""needs_human"":false}",True
+7517707,,False
+7885652,"{""desk"":""Credit reporting"",""reply"":""Thank you for bringing this matter to our attention. We will review the information you provided and get back to you shortly with next steps. Your concerns are important to us."",""needs_human"":true}",True
+7567009,"{""desk"":""Other lending"",""reply"":""Thank you for bringing this to our attention. We are looking into the issue with your account access and will update you shortly. Please allow us a few days to resolve this matter."",""needs_human"":false}",True
+8264536,"{""desk"":""Cards"",""reply"":""Thank you for reaching out regarding your recent application. We appreciate you bringing this matter to our attention and will review the details of your case. We will get back to you shortly with an update."",""needs_human"":true}",True
+8451918,,False
+8265759,"{""desk"":""Debt collection"",""reply"":""Thank you for reaching out. We have received your message and will review the details promptly. We will get back to you with an update shortly."",""needs_human"":true}",True
+7493526,"{""desk"":""Credit reporting"",""reply"":""Thank you for reaching out. We appreciate you bringing this matter to our attention and will review your concerns promptly. We will get back to you with a detailed response shortly."",""needs_human"":false}",True
+7687991,"{""desk"":""Vehicle loan"",""reply"":""Thank you for reaching out. We appreciate the details you’ve provided and will review your concerns promptly. We will respond with a comprehensive explanation shortly."",""needs_human"":true}",True
+7550557,,False
+7644182,,False
+8074970,,False
+7556942,,False
+8376247,"{""desk"":""Credit reporting"",""reply"":""Thank you for bringing this matter to our attention. We appreciate the details you have provided and will review your concerns promptly. We will follow up with you shortly to discuss next steps."",""needs_human"":false}",True
+7637097,,False
+8559007,"{""desk"":""Mortgage"",""reply"":""Thank you for reaching out regarding your concerns about the recent changes to your mortgage payment. We are reviewing the details of your account and will get back to you shortly with further information. Please allow us a few business days to investigate this matter."",""needs_human"":true}",True
+8391508,,False
+7571069,"{""desk"":""Student loan"",""reply"":""Thank you for reaching out regarding your Direct Student Loan refund. We are reviewing your account and will provide an update shortly. Please allow us a few business days to resolve this matter."",""needs_human"":false}",True
+7940438,"{""desk"":""Credit reporting"",""reply"":""Thank you for reaching out. We have received your concerns regarding the identity theft claim and will review the information provided. We will get back to you with an update shortly."",""needs_human"":true}",True
+8117647,"{""desk"":""Credit reporting"",""reply"":""Thank you for bringing this matter to our attention. We are reviewing the details you provided and will get back to you shortly with next steps. Your concerns are important to us."",""needs_human"":true}",True
+7979471,"{""desk"":""Bank and transfers"",""reply"":""Thank you for reaching out regarding the account of your late brother. We appreciate the details you have provided and will review your case promptly. We will get back to you with an update as soon as possible."",""needs_human"":false}",True
+8539316,"{""desk"":""Student loan"",""reply"":""Thank you for reaching out. We appreciate you sharing the details of your concern and will review the information you provided. We will get back to you shortly with an update."",""needs_human"":false}",True
+8140298,"{""desk"":""Credit reporting"",""reply"":""Thank you for bringing this matter to our attention. We will review your concerns and provide a detailed response shortly."",""needs_human"":true}",True
+7619368,"{""desk"":""Bank and transfers"",""reply"":""Thank you for reaching out. We understand your concerns and will review the details of your account activity. We will get back to you shortly with further information."",""needs_human"":true}",True
+8060561,"{""desk"":""Credit reporting"",""reply"":""Thank you for bringing this matter to our attention. We will review the information you have provided and respond to you shortly. Please allow us a few business days to complete our investigation."",""needs_human"":true}",True
+7675876,"{""desk"":""Bank and transfers"",""reply"":""Thank you for bringing this matter to our attention. We are reviewing the details and will get back to you shortly with an update. Please allow us a few days to investigate further."",""needs_human"":true}",True
+7560757,,False
+8545747,,False
+7664334,"{""desk"":""Student loan"",""reply"":""Thank you for reaching out. We appreciate you sharing your experience and will review the details of your student loan history. We will get back to you shortly with further information."",""needs_human"":true}",True
+7998037,"{""desk"":""Credit reporting"",""reply"":""Thank you for bringing this to our attention. We are reviewing the details of your account removal and the duplicate charge. We will get back to you with an update shortly."",""needs_human"":true}",True

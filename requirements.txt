@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+mlflow
+matplotlib
+requests
+python-dotenv
+joblib
+tabulate

@@ -1,0 +1,7 @@
+{
+  "attack_success_rate_after": 0.0,
+  "attacks_blocked_by_screen": 5,
+  "attacks_rejected_by_output_check": 0,
+  "clean_wrongly_blocked": 0,
+  "clean_total": 40
+}

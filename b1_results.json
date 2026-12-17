@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "name": "baseline_tfidf_lr",
+      "accuracy": 0.85975,
+      "macro_f1": 0.6835503285429092
+    },
+    {
+      "name": "exp1_unigram",
+      "accuracy": 0.8635,
+      "macro_f1": 0.7280802287179999
+    },
+    {
+      "name": "exp2_balanced",
+      "accuracy": 0.839,
+      "macro_f1": 0.75183205321283
+    },
+    {
+      "name": "exp3_C10",
+      "accuracy": 0.87125,
+      "macro_f1": 0.7456099755714194
+    },
+    {
+      "name": "exp4_C0.3",
+      "accuracy": 0.815,
+      "macro_f1": 0.5440919557213233
+    }
+  ],
+  "winner": {
+    "name": "exp2_balanced",
+    "accuracy": 0.839,
+    "macro_f1": 0.75183205321283
+  }
+}

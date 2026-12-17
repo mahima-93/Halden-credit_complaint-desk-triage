@@ -1,0 +1,30 @@
+{
+  "top3_pairs": [
+    [
+      189,
+      "Credit reporting",
+      "Debt collection"
+    ],
+    [
+      82,
+      "Credit reporting",
+      "Cards"
+    ],
+    [
+      52,
+      "Cards",
+      "Bank and transfers"
+    ]
+  ],
+  "stratified": {
+    "accuracy": 0.85975,
+    "macro_f1": 0.6835503285429092
+  },
+  "grouped_first60": {
+    "accuracy": 0.85825,
+    "macro_f1": 0.6894973539276681
+  },
+  "delta_accuracy": -0.0015000000000000568,
+  "delta_macro_f1": 0.005947025384758886,
+  "note": "If scores drop, near-duplicate narratives leaked across the first split and inflated it."
+}

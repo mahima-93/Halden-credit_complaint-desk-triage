@@ -1,0 +1,830 @@
+complaint_id,true,raw,pred,prompt,model
+7689435,Mortgage,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+my mortgage was sold to newrez in XX/XX/2023 and since then i dont have communication with them. Its very difficult to make payment, there is always a problem in the website and by phone also. An operator comes out saying that they can not receive calls at this time. In XXXX and XXXX It was very complicated to make payment I had to insist every day more than 10 times daily by phone and website. But this month has been impossible. I am worried that the deadline is approaching, which is XX/XX/2023. My credit can be damaged and also I will have to pay late charges. And that will be a problem for me, be due to the irresponsibility of newrez. I wish you can help me. thank you
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8406189,Mortgage,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+I asked for help via phone in XXXX due to my XXXX. Was told I would get a loss mitigation packet in the mail. They did not send it.
+
+I called for one again, again it wasnt sent and this form was no longer available on their website. 
+
+Called again in XXXX, was finally sent the packet and filled it out. Emailed it. 
+
+Got a notification that my mortgage was being sold, however there was no actual sale because mortgage went from my mortgage company to my same mortgage company. 
+
+In early XXXX I got a letter about my qualifying for a COVID assistance program and that Id get the details in 15 days. It is the end of XXXX and Ive still not heard back. When I called my lender it turns out they want me to be 90 days late before they will give any kind of answer, which guarantees I wont be able to use Covid assistance. Also they are required to give an answer within 30 to 45 days max. Which they have not done
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8182844,Mortgage,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+Hi : My prior complaint with the CFPB is XXXX. 
+I've been able to get to & work with XXXX  people at both PHH 's Ombudsman & XXXX XXXX XXXX Escalations, Lost Mitigations Departments. 
+The latest for me : submitted a loan mod, passed thru Underwriters, but denied by loan carrier. 
+
+However, PHH is still not directly responding to my main complaint which is : PHH overseas reps repeatedly gave me THE WRONG INFO re : PHH policies during XXXX. 
+
+PHH has never directly acknowledged their responsibility in my growing outstanding balance -- nor offered any make-good. 
+
+Essentially, they're saying : "" Oh, we gave you wrong info. But this is 100 % your problem. '' I call that corporate bullying. 
+
+There must be someone at PHH who has the seniority to hear, comprehend, and do something to help.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8049148,Debt collection,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+In summary : The company sent an amount of approximately XXXX to collections which is now {$2500.00}. 
+
+Background : I signed a joint lease with my XXXX  from XX/XX/XXXX, XXXX XXXX, XXXX, for a rental at XXXX XXXX XXXX XXXX XXXX TX XXXX XXXX XXXX XXXX XXXX XXXX We lived apart for many years and had this cohabitation arrangement for the duration of the lease. I notified the leasing office in XXXX and XXXX that I was no longer at the property, and I was moving out and left my keys. 
+
+Although I had been living elsewhere before XX/XX/XXXX, I kept my obligation to pay the lease out and removed the remainder of my belongings at the end of XXXX, moving those items into storage located in another city. The remaining items on the property belonged to my ex. Im now trying to buy a home, and this has popped up on my credit, unbeknown to me. 
+
+I am surprised since I provided my XXXX  with enough financial resources through the divorce to cover more than what she would owe in rent, plus she moved another adult into the property after I left. The office agreed to allow her to stay. She later was notified that she could not gain approval to lease on her own. I was out of the picture at this point and had nothing to do with that agreement. Based on principles and what is fair and lawful, I should not be held responsible for someone elses debt. I paid the rent from XX/XX/XXXX- XX/XX/XXXX and do not owe anything additional as my lease was up, plus I left the deposit. 
+
+I sent a letter and they are supposed to investigate the complaint after XXXX when they are back in the office. I need this resolved quickly to move forward with my home purchase.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8318598,Cards,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+I applied and was approved for a Capital One credit card with a 0 % APR. The promotional offer was set to expire on XX/XX/2024. The total balance was paid in full on XX/XX/2024. However, Capital One assessed interest rates on the remaining balance throughout XXXX. After speaking with Capital One representative, he informed me that the balance had to be paid off in XXXX, which makes no sense if the promotion was set to expire on XX/XX/24. I have utilized this type of promotion in the past and have never had a similar issue in which the balance must be paid two months before the offer expires. 
+Furthermore, there is no indication in any of the monthly statements of when the promotional APR is set to expire, which is not the norm in any of the other companies I have utilized. All of the statements I have from other credit cards clearly show when the promotion expires. I had to call to figure out when my promotion had to be paid in order not to incur interest charges.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8004366,Vehicle loan,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+Mislead by the sales person and the advertisement on the wall about an additional fee that would cover insurance, this turned out to be untrue and the vehicle was impounded for no insurance. Not reporting anything to the credit bureau about the loan, not applying payments when made online.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8258160,Student loan,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+On XX/XX/XXXX, my private student loan with Sallie Mae Bank ( Loan Number : XXXX XXXX XXXX XXXX ) was approved for residency deferment because I am in XXXX XXXX with a program end date of XX/XX/XXXX, and I submitted a completed form by my program confirming the end date. The approval letter stated the loan is eligible for 60 months, but payment will resume once the program is completed. 
+
+On XX/XX/XXXX, I received an email stating that the deferral ended on XX/XX/XXXX, months before my program 's end date. 
+
+I made several efforts to speak with the provider to notify them of the program end date stated on the form I submitted, which was XX/XX/XXXX. Every time I called, there was a different customer service agent with no record or documentation of my prior call or complaint. 
+
+I requested they look at the deferment form I submitted earlier to confirm the program end date, but there was no record of such a form, and eventually told by an agent to resubmit a new form. 
+I could not resubmit a new deferment form in time because of my schedule and the nature of my duties, where I leave home early and return late, leaving me little or no time. 
+
+I was required to make monthly payments of over {$1000.00}, which I couldn't afford, and the loan was reported delinquent, and my credit score decreased by over XXXX points. 
+
+Their error and fragmentation in their system caused me significant financial hardship, which hurt my credit score, and above all, I was traumatized by the way and manner in which this issue lingered without a solution. 
+
+I am writing because somebody has to speak up. I know many borrowers are in similar situations and at the mercy of powerful lenders or institutions like this. This has to stop ; no one should go through such a harrowing experience because of a student loan.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8249256,Other lending,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+Money4U was deceptive in their debt collection practices. 
+I fell behind on my loan. Money4U spent 3 months attempting to debit payment from my checking account. Sometimes XXXX or XXXX times a day. At random times and days of the week.
+
+They sent me a text message and an email on multiple occasions, offering settlement and repayment options, but when I responded they never responded back. 
+The last time I messaged in I did get a response telling me I could avoid garnishment if I started on a repayment plan, but just received notice from my employer that a garnishment is set to begin. 
+They also have threatened the same law suite multiple times but I was never served for any law suite .
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7553579,Debt collection,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+Date : XXXX XXXX  Company : Diversified adjustment company Total amount in debt : {$490.00} Amount Owed with XXXX : {$99.00} Interest charge : {$0.00} Amount in fees : {$0.00} You paid or were credited this amount towards your debt : {$0.00} Im not understanding why Im being charged over XXXXXXXX XXXX & I only owe them {$99.00}.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8403490,Other lending,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+When I applied for the furniture loan, I signed up for 12 month XXXX interest. I spoke to a Tower Loan representative and she tried to get to to agree to 24 month payment. I specifically said NO and agreed to the 12 month plan. Well I went to pay my first payment and it's setup for 24 month.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7747725,Vehicle loan,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+I bought 2 vehicles from U S. Auto, I was current on both vehicles until they switched to Westlake Financial and I notice on my bill how I'm missing payments. And My premiums that was apart of my original loan was never refunded at all. Saying that any gap or extended warranty I had Westlake don't honor, I then stated well that was apart of my agreement that I sign.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7517707,Debt collection,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+On XXXX Midland Credit Management placed a collection for a XXXX XXXX XXXX store account on my credit as a collection. The amount listed is {$930.00}. I have not opened, nor authorized anyone on my behave to open, this account.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7885652,Credit reporting,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+i recently check my credit report and notice some items that wasn't mine so i sent a identity theft report to all 3 CRA 's ( XXXX, XXXX, AND EXPERIAN ) REQUESTING THEM TO BLOCKED AND DELETE THE ITEMS FROM MY CREDIT REPORT WITHIN 4 BUSINESS DAYS REQUIRED BY LAW. THEY HAVE VIOLATED THE FCRA BY NOT BLOCKING NOR DELETING THEM WITHIN THE TIME FRAME. 
+
+I HAVE ATTACHED THE COPIES BELOW FOR YOUR REFERENCE
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7567009,Mortgage,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+XXXX XXXX  : I changed my email address online at newrez.com and have had no account access since then. 
+
+XXXX XXXX, XXXX  : I called in and was told they would submit a ticket. I should wait one month. 
+
+-XXXX  XXXX, XXXX  : I again called in. Told to wait 24 hours this time. 
+
+-XXXX  XXXX, XXXX  : Third time I called in. Spoke to XXXX and then a lady supervisor. Supervisor said they should have been able to delink the email when I originally called in. She can see the two tickets from XX/XX/XXXX & XX/XX/XXXX but they are still pending. No notes have been added, so they havent yet been worked on. Told there is no way to speak to the IT department. I just have to wait. I should receive an email when the process has been completed. 
+
+-Today, XX/XX/XXXX  : Fourth time calling. Still getting all the same error messages : Unable to Sign In, Good News, It Looks Like You Already Have an Account etc. XXXX XXXX was unable to get me any further. 
+
+When I try to create a new account, it will say Good News, You Already Have An Account. When I try to reset the password, I receive an email to my old email address that says Password Reset Request Denied... At this time your password can only be reset by an administrator because you are currently locked out of your account. This email tells me to call the same XXXX number for help. I've been calling now for 7 months and still have NO ONLINE ACCOUNT ACCESS.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8264536,Cards,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+I applied in good faith for a credit card with Discover in XXXX. I was denied my own account because of an account my husband has opened under his name. 
+I believe this is in violation of the Fair Credit Opportunity Act.
+
+1691. Scope of prohibition ( a ) Activities constituting discrimination It shall be unlawful for any creditor to discriminate against any applicant, with respect to any aspect of a credit transaction ( 1 ) on the basis of race, color, religion, national origin, sex or marital status, or age ( provided the applicant has the capacity to contract ) ; ( 2 ) because all or part of the applicant 's income derives from any public assistance program ; or ( 3 ) because the applicant has in good faith exercised any right under this chapter.
+
+( b ) Activities not constituting discrimination It shall not constitute discrimination for purposes of this subchapter for a creditor ( 1 ) to make an inquiry of marital status if such inquiry is for the purpose of ascertaining the creditor 's rights and remedies applicable to the particular extension of credit and not to discriminate in a determination of credit-worthiness
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8451918,Other lending,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+Pioneer Military Loans is not honoring Louisiana SCRA, Louisiana statute XXXX to my loan and declined. I have had used the above statue on other loans companies and have credited my account and adjusted the new rate.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8265759,Other lending,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+Was ordered to go to court. The judge cleared it. Still being harassed. Threats to take future property and garnish wages
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7493526,Credit reporting,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+According to the Fair Credit Reporting Act 15 USC 1681 section 602 a states "" There is a need to insure that consumer reporting agencies exercise their grave responsibilities with fairness, impartiality, and a respect for the consumers right to privacy. '' XXXX and XXXX and TransUnion are consumer reporting agencies and I am the Consumer. I have the right to make sure my private information isn't shared which is backed by 15 USC 6801 which states '' It is the policy of the Congress that each financial institution has an affirmative and continuing obligation to respect the privacy of its customers and to protect the security and confidentiality of those customers nonpublic personal information. '' ( XXXX XXXX, XXXX XXXX, XXXX XXXX XXXX XXXX, XXXX  XXXX, National Credit System, ) is a financial institution by definition under that title. 15 USC 1681 section 604 a section 2 states that "" In general Subject to subsection ( c ), any consumer reporting agency may furnish a consumer report under the following circumstances and no other : in accordance with the written instructions of the consumer to whom it relates. '' ( XXXX XXXX, XXXX XXXX, XXXX XXXX XXXX XXXX, XXXX XXXX XXXX XXXX XXXX XXXX and the Consumer reporting agencies XXXX and XXXX and TransUnion do not have my consent to furnish this information and they surely do not have my written consent. Any and all consent to XXXX, XXXX, TransUnion XXXX XXXX, XXXX Bank, XXXX XXXX XXXX XXXX ) whether it be verbal, non-verbal, written, implied or otherwise is revoked. 15 USC 6802 ( b ) ( c ) states that "" A financial institution XXXX not disclose nonpublic personal information to a nonaffiliated third party unless the consumer is given an explanation of how the consumer can exercise that nondisclosure option. '' Never informed me of my right to exercise my nondisclosure option. XXXX XXXX, XXXX XXXX, XXXX XXXX XXXX XXXX Not only that 15 USC 1681C ( a ) ( 5 ) states '' Except as authorized under subsection ( b ), no consumer reporting agency may make any consumer report containing any of the following items of information Any other adverse item of information, other than records of convictions of crimes which antedates the report by more than seven years. '' This account is an adverse item they are reporting again without my permission which is against the law. 15 U.S. Code 1681s2 ( A ) ( 1 ) A states "" A person shall not furnish any information relating to a consumer to any consumer reporting agency if the person knows or has reasonable cause to believe that the information is inaccurate. 15 U.S. Code 1681e states '' Every consumer reporting agency shall maintain reasonable procedures designed to avoid violations of section 1681c of this title and to limit the furnishing of consumer reports to the purposes listed under section 1681b of this title. Equifax and Experian and TransUnion are not maintaining reasonable procedures. Also 12 CFR 1016.7 states that "" A consumer may exercise the right to opt out at a
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7687991,Vehicle loan,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+To : Ford Motor Credit Since Ford Motor Credit is the bank, I was approved for financing I would like Ford Credit to answer me and the Consumer Financial Protection Bureau what Ford Credit is agreeing with XXXX XXXX XXXX of XXXX with? That is on page three, as it states on page three under Federal Notices If appliable to transaction, to help the government fighXXXX XXXX  and money laundering activities, Federal Law requires financial institutions to obtain, verify and record information that identifies each person who opens and account. Please explain exactly what is being said in very descriptive Essay to The Consumer Financial Protection Bureau and myself, XXXX XXXX XXXX? 
+Furthermore, under Federal Notices it says, What this means for you is when is that you will be ask your name address, birth date to identify you, you may also be asked your driver 's license? That does not even come close to explain what the top half of the paragraph meant. Why the confusion and delusion? On Document labeled attachment XXXX XXXXXXXX XXXX states I ask for the interest rate after he went over different options. Now wouldnt I have asked for the rate at the first option? 
+Second Point 9.5 % APR for a car loan at my exception credit ( credit bureau summary attached His he, are even you guys out of your mine? 
+Third Point why did it take all day ( approximately 15 minutes ) to get down to 6.39 %? 6.39 % should have been the first and only option. 
+Fourth point, on page one how did XXXX XXXX get my social security number? I did not give it to him. I do not carry my social security card in my pocket. I have not needed it in years and years. 
+Fifth point, what does Ford Credit mean by they can not comment on explicit or implicit comments made by customer and dealer. I never said anybody said anything verbally. Now obviously XXXX XXXX XXXX of XXXX reported to Ford Credit that either customer and or dealership said something explicit verbally and I want to know what was said to Ford Credit by XXXX XXXX of XXXX in their last Consumer Financial Protection Bureau report.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7550557,Bank and transfers,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+During the pandemic I was working at XXXX XXXX in XXXX SC I received in the mail a bank of America card for unemployment I told the people at my work wrote a handwritten letter sighed and dated it to send to unemployment thought it was taken care of but got layed off a lil over a year later and there was an account opened in my name bank of America sent the people another card with my name on it to a address that is not mine and I still haven't received unemployment which it's to late now I guess but still want to see what I can do bank of America shouldn't be able to open accounts for any reason without someone's knowledge.. and just a few months ago I received bank of America bank statements with all foreign names a a bunch of XXXX transactions on it the people would put like {$1800.00} through XXXX and then XXXX all the money to 3 or 4 different foreign names and I never opened that account either but they have my address somehow so I got like 2 statements and my unemployment card accidentally I guess
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7644182,Vehicle loan,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+Payments and pay off amount have not been updated since XX/XX/2023. Therefore my credit score is not reflecting correctly and it cost me the purchase of my home! I have called numberous times, so did the lender and yet nothing no answers. Every time I call I get the same response I will get a call within an hour and no one has ever called back. I have email with no responses to the supervisor any attempt the company has failed to answer for the last 3 Months.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8074970,Cards,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+I applied for a Kohls card in store in XXXX of 2023. I called customer service explaining the address was wrong that they use, which to that they said no problem let me change the address and send a new card. I waited for the card and nothing came. I called again to request they send out a card and still I have no received a card, just emails of the balance owned.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7556942,Other lending,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+I received an emailed unsolicited loan decline from an organization called Explore Credit. Because of my already low XXXX XXXX, I have not applied for loans since XX/XX/XXXX. Until today ( XX/XX/XXXX ) I had never heard of Explore Credit nor applied for one of their loans through a third-party or otherwise.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8376247,Vehicle loan,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+I have retained new copies of my credit reports, and noticed that Flagship credit acceptance did not furnish the credit bureaus with the required disclosure, within the period required by law. Flagship credit acceptance are required by federal law to place a "" notice of dispute '' on my account within 30 days of my dispute, which was signed for on XX/XX/2023 at XXXX XXXX. I have retained a copy of the signature and date of receipt, as well as a time-stamped copy of my credit reports, showing that they have violated the Fair Credit Reporting Act, Section 623 ( a ) ( 3 ) and/or the Fair Debt Collection Practices Act Section 807 ( 8 ) by not placing the disclosure within the required 30-day period.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7637097,Student loan,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+I received notification that my Borrower Defense to Repayment applications for XXXX XXXX XXXXXXXX and XXXX XXXX XXXX XXXX XXXX were approved under the XXXX XXXX XXXX Settlement  agreement. The email correspondences advised my eligible loans would remain in forbearance until I receive relief. 
+
+Currently, Nelnet is showing that I have a payment due on XX/XX/2023, in the amount of {$520.00}. I have contacted both Nelnet and the XXXX XXXX to Repayment XXXX  multiple times to no avail.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8559007,Mortgage,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+Mr. Cooper is the Servicer on my Mortgage and have raised my monthly mortgage payment XXXX without sending any Notice by Mail before raising my payments. They have sent a ( Cease and Desist letter placing it on my Mortgage Account. I have NO CONTRACT with Mr. Cooper and they have NO RIGHT to Raise my monthly payments or put a CEASE AND DESIST ON MY ACCOUNT. This raise in my monthly payments are putting a stress on my ability to make my normal payments of XXXX. I feel if Mr. Cooper continues to force this XXXX Fee I should be able to take legal action against them and seek compensation for the stress it is causing on me. This Company has numerous Complaints filed against it already for various violations against people..
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8391508,Bank and transfers,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+date : XXXX  {$1500.00}, company has not let me withdrawl. i was charge for XXXX in my bank account from gemini app even though i mistake put money in the app and trying to cancel multipple times.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7571069,Student loan,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+XXXX Dear XXXX XXXX XXXX : Thank you for contacting the U.S. Department of Educations ( ED ) Office of Federal Student Aid. 
+We have received your inquiry regarding the Federal Direct Student Loan that is currently being serviced by MOHELA. 
+Your concern, as we understand it, is regarding your anticipated refund for your {$70000.00} made on XX/XX/XXXX is not yet received. 
+MOHELAs records indicate the refund was sent to your bank. Your bank returned the payment to the US Treasury. US Treasury refunds are processed within XXXX business days. 
+Student loan interest will resume starting on XX/XX/XXXX, and payments will be due starting in XXXX. MOHELA will notify you before payments restart. 
+On XX/XX/XXXX, ED announced several changes and updates that will bring borrowers closer to forgiveness under IDR plans. These adjustments to accounts include conducting a one-time revision of IDR payment counters to address past inaccuracies and permanently fix IDR payment counting by reforming EDs IDR tracking procedures going forward.
+
+This adjustment process has now begun for every borrower account that has at least one Direct Loan or one ED-held FFEL Program Loan . All payments identified to be counted will be communicated to your servicer to make the one-time update to your account. We have already begun reviewing loans that have been in repayment long enough to qualify for IDR forgiveness ( borrowers who have been in repayment for XXXX or XXXX years ). 
+Please be assured we are continuing to identify and notify borrowers who reach the necessary forgiveness threshold of XXXX or XXXX  months worth of qualifying payments, depending on the repayment plan and type of loan. Notifications will be sent out every two months until next year, at which point all borrowers who are not yet eligible for forgiveness will have their payment counts updated. If this review results in you being eligible for IDR forgiveness, you will be contacted and given the chance to opt out of receiving the forgiveness. As your servicer, MOHELA will notify you directly after your forgiveness is processed. 
+We have provided some information on the one-time adjustment below. More information is available at https : //studentaid.gov/announcements-events/idr-account-adjustment. 
+The account adjustment will count time towards IDR forgiveness, including : any months in a repayment status, regardless of the payments made, loan type, or repayment plan ; XXXX or more months of consecutive forbearance or XXXX or more months of cumulative forbearance ; any months spent in economic hardship or military deferments in XXXX or later ; any months spent in any deferment ( with the exception of in-school deferment ) prior to XXXX ; and any time in repayment ( or deferment or forbearance, if applicable ) on earlier underlying loans that are part of a consolidation loan. 
+Generally, repayment status includes any periods where the borrower was enrolled in a repayment plan. Repayment status does not include pe
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7940438,Debt collection,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+I won't tolerate your attempt to dismiss my identity theft claim as an error or a misrepresentation of material fact. WHO ON EARTH GRANTED YOU THE AUTHORITY TO DETERMINE WHAT CONSTITUTES A MATERIAL FACT? YOU'RE NOT A JUDGE, A JURY, OR IN ANY POSITION TO MAKE SUCH JUDGMENTS! YOU HAVE ABSOLUTELY NO RIGHT. 
+
+XXXX XXXX The Federal Trade Commission XXXX FTC ) makes it crystal clear that when you receive an FTC identity theft report filed with a law enforcement agency ( which is the FTC itself ), your obligation is to comply with the law. 
+
+This is your final opportunity to process my identity theft request properly, or I WILL TAKE LEGAL ACTION IN A COURTROOM where you will BE HELD ACCOUNTABLE for the damage caused to my reputation, credit, and the emotional turmoil I've endured due to this matter. Rest assured, the negligence regarding MATERIAL facts will become GLARINGLY EVIDENT, and you will be compensating me for your recklessness.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8117647,Cards,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+I noticed on my credit report alerts from chase that someone opened 4 credit cards under my name and with my personal information. In XXXX i started receiving these "" alerts about past due balance '', "" it looks like your using your credit '' and "" you credit card balance went up '' which was really weird. My credit score went from XXXX to XXXX in XXXX to three weeks. 
+
+My XXXX XXXXt report shows the following : XXXX XXXX card balance shows {$10000.00} with credit limit of {$12000.00}. Authorized user since XX/XX/23 XXXX ACCT # XXXX
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7979471,Bank and transfers,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+My brother died on XX/XX/2023, leaving a checking and savings account open with M & T bank in XXXX, PA, in the amount of {$1500.00}. I contacted the branch XXXX and was instructed on what were the necessary items to be provided in order to receive this money. My brother had no wife, no children, and both parents are deceased, so I am his next-of-kin. I provided a certified death certificate, a copy of the paid-in-full funeral home invoice for cremation and graveside services, and a letter of intent stating my reason for claiming my brother 's funds with my notarized signature. I can't remember the exact date that I called M & T Bank, but it was some time in the middle of XX/XX/2023. The last correspondence I received was a piece of paper requesting a notarized signature along with boxes to check stating various facts, but I disagreed with XXXX of them, so I called the branch XXXX many times to tell her this, and she refused to answer my phone calls or return my calls. Specifically, I did not want to check the box which said that I acknowledge receipt of {$1500.00} because I have not received any money.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8539316,Student loan,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+I made a previous complaint with CFPB on XX/XX/XXXX, and was provided documentation on XX/XX/XXXX, supposedly to answer my questions. It did not and it only created new questions. On my XXXX XXXX XXXX XXXX XXXX, my interest balance jumped by {$7400.00} between XX/XX/XXXX, and XX/XX/XXXX. I asked for an itemization on how that interest was accrued and was told by Nelnet that they do not provide that information. I then asked for statements from the time Nelnet acquired my loans and XX/XX/XXXX - I received no statements prior to XX/XX/XXXX, and was told if no payment is due, they are not required to send statements. I could understand this IF no activity was happening on my account. However, if interest accrues and changes the balance, I believe I am entitled to a statement to track these changes and ensure accuracy. Further, payments were being made to my account, even though COVID, which Nelnet apparently thought no one was entitled to statements during this time period. I want and deserve statements showing how moneys are applied, charged and how interest accrues. Today is XX/XX/XXXX, and I have not received a statement since XX/XX/XXXX. Again, I am told they do not have to provide statements if no payment is due. This statement makes no sense, because My XX/XX/XXXX, statement shows no payment due! I want copies of monthly statements from XX/XX/XXXX, to XX/XX/XXXX. I also want a statement for XX/XX/XXXX. If Nelnet alleges they do not have these statements, I would like an itemized list of how {$7400.00} was added to my account. 
+I am attaching my XX/XX/XXXX, statement showing no payment due, and the XX/XX/XXXX, response from Nelnet. Please see highlighted section of page 12.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8140298,Credit reporting,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+XXXX XXXX a ( d ) ( XXXX ) ( A ) ( i ) clearly states that transactions between the consumer and the XXXX XXXX XXXX report is NOT included on the consumer reports. Yet XXXX is reporting this information.. The reporting of excluded information pursuant to XXXX XXXX a ( d ) ( XXXX ) ( A ) ( i ) on a consumer report is a clear violation of XXXX compliance. Provide me with the XXXX compliance disclosure on reporting transactions to a consumer reporting agency. I need the transactions reporting as late, collection/charge-off status and any other derogatory information deleted from my consumer reports effective immediately. Before you think to reply that this account has been "" validated ', let 's be clear that I am not asking you to validate or verify anything. So please do not respond by telling me that as a tactic to waste my valuable time. Some of the negative accounts have been placed in Collection/Charge-Off Status WITHOUT mailing me a copy of IRS form XXXX Cancellation XXXX Debt. XXXX and the creditors reporting collections/Charge-Offs, late payments/other derogatory information in my consumer reports are in violation of XXXX XXXX ss XXXX Returns Relating to XXXX Cancellation of Indebtedness By Certain Entities. If this derogatory account information is not deleted from my consumer reports within 30 days, I will be forced to officially file IRS form XXXX : XXXX XXXX AND IRS form XXXX : Application For Award For Original Information Overview with the Internal Revenue Service against ALL entities involved.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7619368,Bank and transfers,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+Chase bank froze my account and held my payroll funds. 
+I woke up on payday and my direct deposit had not posted. I called my employer and they said they posted to my direct deposit account on file. 
+Upon calling chase they said they froze my account and are closing it. There was no notice and they posted a notification the day they closed it which was the day of payroll!!! And immediately froze my funds and after XXXX hours no one could tell me why or tell me how to get my payroll. 
+After 5 days they allowed me to withdraw my payroll. Still have no idea why they closed my account. Then all bills paid from this were late and rejected and caused me fees to returned payment fees.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8060561,Credit reporting,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+To Whom It May Concern, Please be advised this is my SECOND WRITTEN REQUEST. The unverifiable and incomplete items listed below remain on my credit report in violation of Federal Law. You are required under the FCRA to have a copy of the original creditors documentation on file to verify that this information is mine and is correct. In the results of your first investigation, you stated in writing that you verified that these items are being reported correctly? Who verified these accounts? You have NOT provided me a copy of ANY original documentation required under Section 609 ( a ) ( 1 ) ( A ) & Section 611 ( a ) ( 1 ) ( A ) ( a consumer contract with my signature on it ) and under Section 611 ( 5 ) ( A ) of the FCRA you are required to promptly DELETE all information which can not be verified.
+
+Please be advised that your company continues to report these unverifiable and incomplete items. These accounts can be considered falsified revenue and illegal by the IRS due to the fact these said accounts have been written off as a tax deduction. How can a payment be collected on an unverifiable and incomplete account, that has already been recorded as a tax deduction. These actions could have severe penalties for falsifying revenue reported to the IRS in accordance with the General Accounting Principles ( GAP Standards ). 
+
+Please remove these unverified and incomplete items listed below : 1. This Account is in Violation Of 15 U.S Code 1681 a ( 4 ) Consumer Right to privacy this XXXX shouldn't be on my credit/consumer report XXXX XXXX XXXX Case Number : XXXX Please remove it from my credit report. 
+
+2. 15 U.S. CODE 1692G - VALIDATION OF DEBTS XXXX XXXXXXXX Account Number : XXXX Please remove it from my credit report. 
+
+3. 15 U.S. Code 1681i - Procedure in case of disputed accuracy XXXX Account Number : XXXX Delete this account. 
+
+4. there is some inaccurate information reporting. 
+XXXX XXXX XXXX Account Number : XXXX Please remove it from my credit report. 
+
+5. 15 U.S. CODE 1692G - VALIDATION OF DEBTS XXXX XXXX XXXX Account Number : XXXX Delete this account. 
+6. The inquiry was not authorized XXXX XXXX Date of inquiry : XX/XX/XXXX Please remove it from my credit report. 
+
+7. The inquiry was not authorized XXXX XXXX Date of inquiry : XX/XX/XXXX Please remove it from my credit report. 
+8. 15 U.S. CODE 1692G - VALIDATION OF DEBTS XXXX Account Number : XXXX Delete this account. 
+
+9. The following personal information is incorrect Account Number : ALSO KNOWN AS : XXXX, XXXX XXXX 10. The following personal information is incorrect Account Number : ALSO KNOWN AS : XXXX XXXX XXXX XXXX 11. The following personal information is incorrect Account Number : EMPLOYER : XXXX 12. The following personal information is incorrect Account Number : NAME : XXXX XXXX XXXX 13. The following personal information is incorrect Account Number : ALSO KNOWN AS : XXXX XXXX XXXX XXXX
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7675876,Bank and transfers,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+On XX/XX/XXXX I discovered XXXX of my Chase bank checks, numbers XXXX and XXXX were fraudulently endorsed and cashed through XXXX  XXXX XXXX. I filed a complaint with Chase bank. At first I was told the matter would be handled within XXXX days, with Chase re-imbursing. Some weeks later a letter came from Chase bank stating XXXX  XXXX XXXX was responsible for re-imbursement and it would be "" 90 days or more ''.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7560757,Cards,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+My husband, an XXXX XXXX XXXX  XXXX  had a credit card debt with Navy Federal that resulted in just recently them taking every cent from our joint account leaving us with absolutely nothing to live off of. The ONLY reason it was even brought back up after all these years is because my husband actually reached out last month to discuss a payoff, set up payments. So in the end he reached out to try to make things right and in return Navy Federal took everything he had and was extremely harsh about it. The first representative he spoke with told him ill get you transferred but you aint getting no money back he said excuse me? and she repeated i will transfer you but you wont get nothing back. Another representative he spoke with told him the agreement he signed for the credit card could not be accessed online that he would look and see if he could send the agreement which we now know was not true and hes legally obligated to provide such documentation. We reached out and explained that i had been ill the last few years and unable to work so my husband was carrying the load himself and we had been struggling to get by the last few years but i took a job just XXXX months ago while XXXX  just to try helping him tackle these debts and get back on track..The money navy federal took included my last check before my XXXX XXXX. I was preparing to pay the {$1500.00} owed to my XXXX for the XXXX  of the XXXX  i am currently XXXX  with due any day. Those funds were due to her that day and i now have nothing at all to pay towards the birth of XXXX XXXX XXXX  XXXX XXXX XXXX XXXX XXXX  last year. Due to the financial hardship weve been experiencing our mortgage was also on hold while we worked on getting a loan modification as we had fallen behind. After XXXX months of waiting we were finally approved with a {$700.00} mortgage increase now making it {$2100.00} with the first payment being due XX/XX/XXXX and we now have NOTHING to pay towards our first mortgage payment after waiting XXXX months! We have to be on a XXXX month trial with this new mortgage so if we do not make payment or are late we will lose our home. It seems that is exactly what is about to happen because we have absolutely no way of replacing what Navy Federal took. I will have to get rid of my current XXXX  plan and will not be able to XXXX  with the XXXX ive seen my whole entire XXXX because i am now unable to pay her the necessary fees before XXXX. Also, this took place XXXX days before my XXXX XXXX XXXX daughters birthday so we also have NOTHING to contribute to her birthday. We had absolutely no food left in the home the day this took place and i was planning on grocery shopping after work. Weve had to have family members come together just to feed the children. I worked so hard to make the funds that they took so that we could comfortably start working towards things and bettering our credit. Even in my last month of XXXX i was taking everyday my workplace had available, barely seeing my fa
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+8545747,Credit reporting,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+ive been a victim of idenity theft i check my credit in janaury and notice a XXXX XXXX XXXX XXXX credit card open under my name that i didnt consent to are had any knowledge of this account. someone open and this XXXX XXXX credit card under my name using my social security number my driver license and my address through united states postal service mail forwarding and also used spoof my cell phone number and open a bank account with XXXX XXXX
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7664334,Student loan,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+I have student loans from 2007. These loans were given to me by Financial Aid and I didn't understand the process of the loans. Each year the balance and service provider has changed. I was taken advantage at the time I received the loans. I didn't understand the terms because I was on an academic scholarship. These loans were dispersed to me with no information on how they would be paid for. I was a teenager at the time.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
+7998037,Debt collection,,INVALID,"You are a complaint router for a lender. Read the customer complaint and choose the ONE desk that should handle it.
+
+Desks:
+- Credit reporting
+- Debt collection
+- Cards
+- Bank and transfers
+- Mortgage
+- Student loan
+- Vehicle loan
+- Other lending
+
+Complaint:
+""""""
+This account was removed from my XXXX credit report, this is with attempted fraud.why do they want to charge it twice.
+""""""
+
+Answer with the desk name only.",openai/gpt-oss-20b
