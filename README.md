@@ -16,7 +16,7 @@ Every LLM call, including retries, is counted in `calls_log.jsonl`; `CALL_CAP` (
 ```bash
 python c1_audit.py                       # produces audit.json
 python c2_classical.py --save            # baseline run, saves router_classical.joblib, logs to MLflow
-python make_eval40.py "eval_pool.csv", "mahimadalvi06@gmail.com","eval40.csv"        # output is saved as eval40.csv                        (complaint_id, desk, narrative)
+python make_eval40.py "eval_pool.csv", "xxxxxxxxxxx@gmail.com","eval40.csv"        # output is saved as eval40.csv                        (complaint_id, desk, narrative)
 python c3_llm_router.py                  # 40 calls
 python c4_compare.py                     # comparison_table.md (write your business observation in memo.md)
 ```
